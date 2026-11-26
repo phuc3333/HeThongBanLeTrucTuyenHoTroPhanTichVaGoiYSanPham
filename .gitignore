@@ -1,0 +1,56 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+**/venv/
+**/.venv/
+
+# Local secrets and environment files
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+
+# Django local data and uploaded files
+*.sqlite3
+*.log
+backend/media/
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local report drafts and generated review/render artifacts at workspace root
+/Bao_cao*.docx
+/Chuong_*.docx
+/Muc_*.docx
+/Thiet_ke_du_lieu.docx
+/demo_bo_sung_cong_thuc.docx
+/*.docx.fix
+/*.pdf
+/report_work/
+/report120_render/
+/docx_render_qa/
+/title_render/
+/.*-review/
+/report-final-*.png
+/verified-*.png
+/kmeans-scores-preview.png
+/minimart-desktop-mockups.html
+/dac-ta-usecase-minimart.md
+/MO_TA_HE_THONG_MINIMART_CHO_AI.md
+/THONG_TIN_HE_THONG_MINI_MART_CHO_VIET_BAO_CAO.md
+/_*.py
+/.inspect*.py
+/*.mjs
+/insert_equations.py
+/update_toc.ps1
+/anh-phu-khoi-phuc-map.csv
